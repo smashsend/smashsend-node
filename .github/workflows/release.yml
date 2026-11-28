@@ -5,6 +5,14 @@ on:
     branches:
       - main
       - beta
+    paths:
+      - 'src/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'rollup.config.js'
+      - 'tsconfig.json'
+      - '.releaserc'
+      - '.github/workflows/release.yml'
 
 permissions:
   contents: write
